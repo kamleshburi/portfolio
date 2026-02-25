@@ -169,6 +169,7 @@ const schema: SchemaConfig = {
 const sameAs: SameAsConfig = {
   linkedin: "https://www.linkedin.com/in/kamleshburimandasi",
   threads: "https://www.threads.com/kamleshburimandasi",
+  discord: "",
 };
 
 const socialSharing: SocialSharingConfig = {
